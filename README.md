@@ -17,14 +17,14 @@ Necesitas Go 1.23 o posterior y conexión a internet para consultar las previsio
 ```sh
 git clone https://github.com/efe13dev/tiempo-cli.git
 cd tiempo-cli
-go install .
+go install -ldflags="-s -w" .
 tiempo --help
 ```
 
 El directorio de binarios de Go debe estar en el `PATH`. Si prefieres probar la aplicación sin instalarla, ejecuta `go run .` desde la carpeta del proyecto. Para generar un binario local:
 
 ```sh
-go build -o tiempo .
+go build -ldflags="-s -w" -o tiempo .
 ./tiempo
 ```
 
