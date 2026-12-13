@@ -1,4 +1,4 @@
-# tiempo-go
+# Tiempo CLI
 
 `tiempo` reúne la previsión meteorológica, el polen y la calidad del aire en la terminal. Funciona sin configuración: por defecto consulta el centro de Totana (Murcia).
 
@@ -15,8 +15,8 @@
 Necesitas Go 1.23 o posterior y conexión a internet para consultar las previsiones. No hay dependencias externas de Go.
 
 ```sh
-git clone https://github.com/efe13dev/tiempo-cli.git tiempo-go
-cd tiempo-go
+git clone https://github.com/efe13dev/tiempo-cli.git
+cd tiempo-cli
 go install .
 tiempo --help
 ```
